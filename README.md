@@ -1,3 +1,5 @@
+<<<<<<< HEAD
+
 # Árvore de Diretórios
 
 **Acesse a aplicação: [directory-tree.vercel.app](https://directory-tree.vercel.app)**
@@ -145,6 +147,11 @@ Para gerar a versão de produção:
 ```bash
 npm run build
 ```
+
+## Observações
+
+- Pastas vazias não aparecem, porque o navegador informa somente os caminhos dos arquivos.
+- A seleção de pastas depende do atributo `webkitdirectory`, disponível nos navegadores modernos.
 
 ## Objetivo acadêmico
 
